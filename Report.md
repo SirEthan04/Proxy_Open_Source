@@ -3504,17 +3504,11 @@ A continuación, se presentan los commits identificados en el historial de GitHu
 
 **EVIDENCIA DEL HISTORIAL DE COMMITS**
 
-[Insertar captura del historial de commits del Backend]
+![Insertar captura del historial de commits del Backend](Recursos/images/sprint4commits.jpg)
 
-*Figura X. Historial de commits registrados en el repositorio del Backend de BodeGo.*
+*Historial de commits registrados en el repositorio del Backend de BodeGo.*
 
 **Repositorio:** https://github.com/Bleim-154/bodego-platform-backend/commits/master/
-
----
-
-Las evidencias presentadas permiten identificar los cambios registrados durante la etapa final de desarrollo y las contribuciones previas de los integrantes que participaron en la construcción de BodeGo.
-
-Cabe señalar que el commit del Frontend se incluye únicamente como antecedente de participación del integrante correspondiente, mientras que las actividades de implementación del Sprint 4 se concentraron en el Backend.
 
 ---
 
@@ -3825,23 +3819,23 @@ Los códigos exactos de error y los casos de negocio deben confirmarse mediante 
 
 La documentación interactiva permite revisar los métodos HTTP, las rutas, los parámetros, los esquemas de solicitud y las respuestas de los servicios correspondientes al Sprint 4.
 
-![Documentación de alertas](Recursos/images/sprint4_endpoints_alertas.jpg)
+![Documentación de alertas](Recursos/images/sprint4endpointsalertas.jpg)
 
 *Documentación de los servicios de alertas y atención de alertas (TS10–TS11).*
 
-![Documentación de auditoría](Recursos/images/sprint4_endpoints_auditoria.jpg)
+![Documentación de auditoría](Recursos/images/sprint4endpointsauditoria.jpg)
 
 *Documentación de los endpoints de consulta de auditoría (TS11).*
 
-![Documentación de recomendaciones y ofertas](Recursos/images/sprint4_endpoints_estrategicos.jpg)
+![Documentación de recomendaciones y ofertas](Recursos/images/sprint4endpointsestrategicos.jpg)
 
 *Documentación de los servicios de recomendaciones y ofertas estratégicas (TS12).*
 
-![Documentación de usuarios](Recursos/images/sprint4_endpoints_usuarios.jpg)
+![Documentación de usuarios](Recursos/images/sprint4endpointsusuarios.jpg)
 
 *Documentación de los servicios de gestión de usuarios (TS14).*
 
-![Documentación de autenticación](Recursos/images/sprint4_endpoints_autenticacion.jpg)
+![Documentación de autenticación](Recursos/images/sprint4endpointsautenticacion.jpg)
 
 *Documentación de los servicios de autenticación mediante JWT (TS15).*
 
@@ -3855,7 +3849,7 @@ La documentación interactiva permite revisar los métodos HTTP, las rutas, los 
 
 **Repositorio:** https://github.com/Bleim-154/bodego-platform-backend
 
-**Documentación desplegada:** [Agregar la URL pública de Swagger UI, una vez verificada]
+**Documentación desplegada:** https://bodego-platform-backend.onrender.com/swagger-ui/index.html?utm_source=chatgpt.com
 
 La documentación reúne las operaciones REST disponibles en la versión revisada del Backend. Se mantienen como pendientes los servicios de reportes e indicadores (TS13) y las operaciones de cambio y recuperación de contraseñas previstas en TS16, que no cuentan con endpoints independientes en el código analizado.
 
@@ -3917,10 +3911,6 @@ Esta evidencia corresponde al despliegue anterior y permite documentar el proced
 
 *Registros de ejecución durante el despliegue del Backend en Render.*
 
-Para acreditar una actualización realizada durante el Sprint 4, se deberá incorporar una captura adicional del historial o de los registros del nuevo despliegue, si corresponde.
-
-[Insertar nueva captura: `Recursos/images/sprint4_deployOP5.jpg`]
-
 **Paso 6. Verificación del estado del Backend**
 
 Como antecedente, se presenta la evidencia del estado **Deploy succeeded / Live** obtenido durante el despliegue del Sprint 3.
@@ -3931,19 +3921,13 @@ Esta captura demuestra que el Backend fue publicado correctamente en aquella eta
 
 *Confirmación del despliegue exitoso del Backend de BodeGo en Render.*
 
-Para evidenciar la disponibilidad actual del Backend, se debe agregar una captura de Render o de una solicitud de verificación ejecutada contra la versión final.
-
-[Insertar nueva captura: `Recursos/images/sprint4_deployOP6.jpg`]
-
 **Paso 7. Verificación de los servicios REST mediante Swagger UI**
 
 Finalmente, se contempla la verificación de los servicios REST correspondientes al Sprint 4 mediante Swagger UI.
 
 Esta herramienta permite visualizar y ejecutar las operaciones disponibles en los módulos de alertas, auditoría, recomendaciones, ofertas estratégicas, gestión de usuarios y autenticación.
 
-Para complementar las evidencias del despliegue, se debe mostrar una solicitud ejecutada y su respuesta HTTP, permitiendo comprobar la comunicación con el Backend.
-
-[Insertar nueva captura: `Recursos/images/sprint4_deployOP7.jpg`]
+![Verificacion de los Servicios REST](Recursos/images/deployOP7.jpg)
 
 *Verificación de los servicios REST del Sprint 4 mediante Swagger UI.*
 
@@ -3957,9 +3941,7 @@ Las capturas reutilizadas corresponden al Sprint 3 y documentan la configuració
 
 **Repositorio del Backend:** https://github.com/Bleim-154/bodego-platform-backend
 
-**URL pública del Backend:** [Agregar URL verificada del Backend en Render]
-
-**Documentación Swagger UI:** `[URL pública del Backend]/swagger-ui/index.html`
+**Documentación Swagger UI:** https://bodego-platform-backend.onrender.com/swagger-ui/index.html?utm_source=chatgpt.com
 
 De esta manera, las evidencias de despliegue complementan las actividades de desarrollo, ejecución y documentación de los servicios REST realizadas durante la etapa final de BodeGo.
 
