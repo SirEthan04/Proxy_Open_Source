@@ -3526,7 +3526,7 @@ A continuación, se presentan las evidencias visuales de las principales funcion
 
 ![Gestión de alertas del Backend](Recursos/images/sprint4alertas.jpg)
 
-*Figura X. Documentación y consulta de alertas de inventario mediante los endpoints REST de BodeGo.*
+*Documentación y consulta de alertas de inventario mediante los endpoints REST de BodeGo.*
 
 ---
 
@@ -3534,7 +3534,7 @@ A continuación, se presentan las evidencias visuales de las principales funcion
 
 ![Recomendaciones estratégicas del Backend](Recursos/images/sprint4recomendaciones.jpg)
 
-*Figura X. Documentación del servicio REST para consultar recomendaciones estratégicas relacionadas con el inventario.*
+*Documentación del servicio REST para consultar recomendaciones estratégicas relacionadas con el inventario.*
 
 ---
 
@@ -3542,7 +3542,7 @@ A continuación, se presentan las evidencias visuales de las principales funcion
 
 ![Ofertas estratégicas del Backend](Recursos/images/sprint4ofertas.jpg)
 
-*Figura X. Documentación de los endpoints REST para registrar y administrar ofertas estratégicas de BodeGo.*
+*Documentación de los endpoints REST para registrar y administrar ofertas estratégicas de BodeGo.*
 
 ---
 
@@ -3550,7 +3550,7 @@ A continuación, se presentan las evidencias visuales de las principales funcion
 
 ![Autenticación del Backend](Recursos/images/sprint4autenticacion.jpg)
 
-*Figura X. Documentación del endpoint REST de autenticación para el inicio de sesión de usuarios.*
+*Documentación del endpoint REST de autenticación para el inicio de sesión de usuarios.*
 
 ---
 
@@ -3849,7 +3849,7 @@ La documentación interactiva permite revisar los métodos HTTP, las rutas, los 
 
 **Repositorio:** https://github.com/Bleim-154/bodego-platform-backend
 
-**Documentación desplegada:** https://bodego-platform-backend.onrender.com/swagger-ui/index.html?utm_source=chatgpt.com
+**Documentación desplegada:** https://bodego-platform-backend.onrender.com/swagger-ui/index.html?utm_source
 
 La documentación reúne las operaciones REST disponibles en la versión revisada del Backend. Se mantienen como pendientes los servicios de reportes e indicadores (TS13) y las operaciones de cambio y recuperación de contraseñas previstas en TS16, que no cuentan con endpoints independientes en el código analizado.
 
@@ -3942,6 +3942,8 @@ Las capturas reutilizadas corresponden al Sprint 3 y documentan la configuració
 **Repositorio del Backend:** https://github.com/Bleim-154/bodego-platform-backend
 
 **Documentación Swagger UI:** https://bodego-platform-backend.onrender.com/swagger-ui/index.html?utm_source=chatgpt.com
+
+**Credenciales:** correo: shupapisteam@gmail.com / contraseña: HolaMundo123+
 
 De esta manera, las evidencias de despliegue complementan las actividades de desarrollo, ejecución y documentación de los servicios REST realizadas durante la etapa final de BodeGo.
 
@@ -4298,7 +4300,7 @@ Universidad Peruana de Ciencias Aplicadas. (2026). *Enunciado del trabajo final:
 - **Despliegue de la Landing Page:** https://sirethan04.github.io/Proxy_Open_Source_LandingPage/
 - **Despliegue del Frontend Web de BodeGo:** https://bodego-frontend.onrender.com/session
 - **Despliegue público del Backend REST:** correo: shupapisteam@gmail.com contra: HolaMundo123+ Link del deploy: https://bodego-frontend.onrender.com/session
-- **Documentación Swagger/OpenAPI del Backend:** 
+- **Documentación Swagger/OpenAPI del Backend:** https://bodego-platform-backend.onrender.com/swagger-ui/index.html?utm_source
 
 ### Gestión del proyecto
 
