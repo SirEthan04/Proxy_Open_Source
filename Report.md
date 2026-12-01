@@ -3367,6 +3367,630 @@ Durante el Sprint 3, el equipo trabajó en la implementación de los servicios R
 ![Estructura / Back Commits](Recursos/images/commitsBack.jpg)
 
 ---
+
+## 5.2.4. Sprint 4
+
+**Sprint 4 – Finalización de los servicios Backend e integración de BodeGo**
+
+Durante el Sprint 4 se planificó continuar y finalizar el desarrollo de los servicios REST de BodeGo, con énfasis en el monitoreo del inventario, los reportes, las recomendaciones estratégicas y la seguridad de acceso. Asimismo, se contempló la revisión de la integración con el Frontend Web, la validación de las operaciones y la consolidación del despliegue de los productos digitales de la plataforma.
+
+#### 5.2.4.1. Sprint Planning 4
+
+El Sprint Planning 4 permitió organizar las actividades correspondientes a la etapa final de desarrollo de BodeGo, tomando como referencia los avances, observaciones y funcionalidades pendientes identificadas durante el Sprint 3.
+
+Durante esta reunión se estableció como objetivo completar las funcionalidades restantes del Backend, reforzar la autenticación y el control de acceso, y verificar la comunicación entre los servicios REST y la aplicación web.
+
+Estas actividades corresponden a las **User Stories US35–US50** y las **Technical Stories TS10–TS16**.
+
+| **Sprint #** | **Sprint 4** |
+|---|---|
+| **Sprint Planning Background** | El Sprint tiene como objetivo completar los servicios Backend pendientes de BodeGo y consolidar la integración con el Frontend Web, considerando el monitoreo y la auditoría, las recomendaciones y ofertas estratégicas, los indicadores y reportes, así como la gestión de usuarios, autenticación y seguridad. |
+| **Date** | 28-11-2026 |
+| **Time** | 3:00 PM |
+| **Location** | Discord |
+| **Prepared By** | Equipo de desarrollo BodeGo |
+| **Attendees (to planning meeting)** | Dany / Mateo / Yorch / Johan / Gior |
+| **Sprint 3 Review Summary** | Durante el Sprint 3 se avanzó en los servicios REST del catálogo y las operaciones de inventario, y se incorporaron mejoras en la Landing Page y el Frontend Web. También se documentaron los servicios disponibles y se presentaron evidencias de configuración y despliegue. Quedaron actividades de validación y funcionalidades adicionales previstas para la etapa final. |
+| **Sprint 3 Retrospective Summary** | Se identificó la necesidad de reforzar la validación de las funcionalidades implementadas, completar los módulos pendientes y verificar la seguridad y la integración entre los servicios REST y el Frontend. Asimismo, se consideró importante mantener evidencias verificables de pruebas, documentación y despliegue. |
+| **Sprint Goal & User Stories** | **US35–US50 y TS10–TS16** |
+| **Sprint 4 Goal** | Completar y verificar los servicios REST restantes de BodeGo para monitoreo, alertas, auditoría, recomendaciones y ofertas, indicadores, reportes y gestión de acceso; revisar su integración con las interfaces existentes y consolidar la documentación, pruebas y despliegue de la plataforma. |
+| **Sprint 4 Velocity** | 99 Story Points (estimación del trabajo comprometido para el Sprint 4). |
+| **Sum of Story Points** | 99 Story Points (68 SP de User Stories y 31 SP de Technical Stories). |
+
+---
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+Durante el Sprint 4 se identificaron los principales aspectos de trabajo necesarios para completar el desarrollo del Backend de BodeGo y consolidar las funcionalidades de la plataforma, utilizando Java, Spring Boot y una arquitectura basada en Domain-Driven Design (DDD).
+
+Las responsabilidades se distribuyeron considerando las **User Stories US35–US50** y las **Technical Stories TS10–TS16**, relacionadas con los servicios de monitoreo, alertas, auditoría, recomendaciones estratégicas, reportes, gestión de usuarios, autenticación y seguridad.
+
+Asimismo, se contemplaron actividades de integración, validación y documentación de los servicios REST, con el propósito de consolidar el funcionamiento de la plataforma y preparar su versión final.
+
+| **Team Member (Last Name, First Name)** | **GitHub Username** | **Monitoring, Alerts & Audit** | **Strategic Recommendations & Offers** | **Dashboard & Operational Reports** | **Business & User Management Services** | **Authentication, Roles & Security** | **API Testing, Integration & Documentation** |
+|---|---|---|---|---|---|---|---|
+| Dany Chavez | Danysss-cmd | C | L | C | C | C | L |
+| Mateo Caldas | Ethan.Matt | L | C | C | C | C | C |
+| Yorch Blanco | Bleim-154 | C | C | C | C | L | C |
+| Johan Saravia | yowuan | C | C | C | L | C | C |
+| Giordano Trejo | igogriogriorgiori | C | C | L | C | C | C |
+
+---
+
+#### 5.2.4.3. Sprint Backlog 4
+
+Durante el Sprint 4, el equipo planificó completar las funcionalidades restantes del Backend de BodeGo, relacionadas con el monitoreo, alertas, auditoría, recomendaciones estratégicas, reportes, gestión de usuarios y seguridad. Asimismo, se contemplaron actividades de validación e integración con el Frontend Web, con el propósito de consolidar el funcionamiento de la plataforma.
+
+El sprint comprende **16 User Stories (US35–US50)** y **7 Technical Stories (TS10–TS16)**, con un total de **99 Story Points planificados**. Las User Stories se presentan primero y posteriormente las Technical Stories, asignando dos tareas exclusivas a cada historia, con identificadores consecutivos desde **TSK147 hasta TSK192**.
+
+**EVIDENCIA DEL SPRINT BACKLOG 4**
+
+[Insertar captura del tablero de Trello correspondiente al Sprint 4]
+
+**Enlace:** [Agregar URL pública del tablero de Trello]
+
+---
+
+| **User Story ID** | **Story Title** | **Task ID** | **Task Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+|---|---|---|---|---|---:|---|---|
+| US35 | Generación de Alertas de Stock Bajo | TSK147 | Implement low-stock alert generation | Implementar la evaluación de stock mínimo y la generación de alertas de reposición mediante `POST /api/v1/alerts/generate`. | 4 | Mateo | Done |
+| US35 | Generación de Alertas de Stock Bajo | TSK148 | Validate low-stock alert generation | Verificar la comparación de existencias con el stock mínimo y la prevención de alertas activas duplicadas. | 3 | Mateo | To Review |
+| US36 | Generación de Alertas por Vencimiento | TSK149 | Implement expiration-based alerts | Generar alertas para lotes vencidos y próximos a vencer, considerando las fechas de vencimiento registradas. | 4 | Mateo | Done |
+| US36 | Generación de Alertas por Vencimiento | TSK150 | Validate expiration alert scenarios | Revisar lotes vencidos, próximos a vencer y las solicitudes repetidas de generación de alertas. | 3 | Mateo | To Review |
+| US37 | Consulta y Filtrado de Alertas | TSK151 | Implement alert listing and filters | Implementar `GET /api/v1/alerts` y `GET /api/v1/alerts/{id}`, con filtros por negocio, producto, lote y estado. | 4 | Mateo | Done |
+| US37 | Consulta y Filtrado de Alertas | TSK152 | Verify alert filtering and empty results | Comprobar la combinación de filtros, los resultados vacíos y la consulta de alertas inexistentes. | 3 | Mateo | To Review |
+| US38 | Atención de Alertas | TSK153 | Implement alert resolution | Implementar `PATCH /api/v1/alerts/{id}/resolve` para registrar la atención de una alerta. | 3 | Mateo | Done |
+| US38 | Atención de Alertas | TSK154 | Validate alert resolution rules | Verificar la resolución de alertas, las solicitudes repetidas y los permisos del Administrador. | 3 | Mateo | To Review |
+| US39 | Consulta de Registros de Auditoría | TSK155 | Implement audit log queries | Implementar consultas mediante `GET /api/v1/audit-logs` y `GET /api/v1/audit-logs/{id}`. | 4 | Mateo | Done |
+| US39 | Consulta de Registros de Auditoría | TSK156 | Validate audit filters and access | Verificar filtros por negocio y entidad, así como las restricciones de acceso a los registros de auditoría. | 3 | Mateo | To Review |
+| US40 | Dashboard de Indicadores del Negocio | TSK157 | Implement consolidated dashboard indicators | Desarrollar un recurso REST que consolide indicadores de inventario, movimientos y alertas para el Dashboard Administrativo. | 6 | Gior | To Do |
+| US40 | Dashboard de Indicadores del Negocio | TSK158 | Test dashboard metrics and frontend consumption | Validar el cálculo de indicadores y su consumo desde las vistas existentes del Frontend. | 4 | Gior | To Do |
+| US41 | Reporte de Inventario | TSK159 | Implement inventory reporting API | Desarrollar una consulta REST de productos, categorías, precios, estados y existencias del inventario. | 6 | Gior | To Do |
+| US41 | Reporte de Inventario | TSK160 | Validate inventory report totals | Comprobar los totales de inventario, los filtros y la separación de información entre negocios. | 4 | Gior | To Do |
+| US42 | Reporte de Movimientos de Inventario | TSK161 | Implement inventory movements report | Desarrollar reportes de entradas y salidas con filtros por período, tipo de movimiento y negocio. | 5 | Gior | To Do |
+| US42 | Reporte de Movimientos de Inventario | TSK162 | Test movement report filters and totals | Verificar resultados por fecha, cantidades registradas y escenarios sin operaciones. | 4 | Gior | To Do |
+| US43 | Consulta de Recomendaciones Estratégicas | TSK163 | Implement strategic recommendations queries | Implementar la generación y consulta mediante `POST /api/v1/recommendations/generate` y endpoints GET. | 5 | Dany | Done |
+| US43 | Consulta de Recomendaciones Estratégicas | TSK164 | Validate recommendation results and scope | Revisar los tipos de recomendaciones, los filtros y la prevención de recomendaciones activas duplicadas. | 3 | Dany | To Review |
+| US44 | Reporte de Mermas del Negocio | TSK165 | Implement waste reporting API | Desarrollar un recurso REST que consolide las cantidades y motivos de las mermas registradas. | 5 | Gior | To Do |
+| US44 | Reporte de Mermas del Negocio | TSK166 | Validate waste reporting calculations | Comprobar totales por motivo, período y producto, además de reportes sin registros. | 4 | Gior | To Do |
+| US45 | Gestión de Ofertas Estratégicas | TSK167 | Implement strategic offer REST management | Implementar la creación y consulta de ofertas mediante `POST /api/v1/offers` y endpoints GET. | 5 | Dany | Done |
+| US45 | Gestión de Ofertas Estratégicas | TSK168 | Verify offer lifecycle and business rules | Revisar edición, activación, desactivación, descuentos permitidos y vigencia de las ofertas. | 4 | Dany | To Review |
+| US46 | Gestión de Usuarios | TSK169 | Implement employee registration and listing | Implementar registro y consulta de usuarios mediante `/api/v1/iam/users`. | 5 | Johan | Done |
+| US46 | Gestión de Usuarios | TSK170 | Validate user status and business isolation | Comprobar la activación y desactivación de usuarios, así como las restricciones por negocio y rol. | 3 | Johan | To Review |
+| US47 | Gestión de Roles y Permisos | TSK171 | Configure administrator and employee access | Configurar restricciones de acceso para los roles Administrador y Empleado mediante Spring Security. | 5 | Yorch | Done |
+| US47 | Gestión de Roles y Permisos | TSK172 | Implement role assignment administration | Completar el mecanismo para asignar o modificar los roles de usuarios desde una operación autorizada. | 5 | Yorch | To Do |
+| US48 | Inicio de Sesión Seguro con Credenciales | TSK173 | Implement JWT authentication endpoints | Implementar `POST /api/v1/auth/login` y `GET /api/v1/auth/me` para autenticar usuarios y consultar la identidad actual. | 5 | Yorch | Done |
+| US48 | Inicio de Sesión Seguro con Credenciales | TSK174 | Validate login security and error responses | Verificar credenciales incorrectas, protección contra intentos repetidos y respuestas de autenticación. | 4 | Yorch | To Review |
+| US49 | Recuperación y Cambio de Contraseña | TSK175 | Implement authenticated password change | Desarrollar la actualización segura de contraseñas con verificación de identidad y validaciones. | 5 | Yorch | To Do |
+| US49 | Recuperación y Cambio de Contraseña | TSK176 | Implement password recovery flow and tests | Implementar la recuperación de contraseñas y verificar la seguridad del proceso de restablecimiento. | 6 | Yorch | To Do |
+| US50 | Cierre Seguro de Sesión Autenticada | TSK177 | Implement authenticated logout and token revocation | Desarrollar el cierre de sesión con invalidación de la credencial activa. | 5 | Yorch | To Do |
+| US50 | Cierre Seguro de Sesión Autenticada | TSK178 | Verify revoked token rejection | Comprobar que un token invalidado no pueda utilizarse nuevamente para acceder a recursos protegidos. | 4 | Yorch | To Do |
+| **TS10** | **Gestión REST de Alertas Operativas** | **TSK179** | Review REST alert generation and queries | Revisar los contratos de generación y consulta de alertas, sus parámetros y respuestas. | **4** | Mateo | To Review |
+| **TS10** | **Gestión REST de Alertas Operativas** | **TSK180** | Test alerts API generation scenarios | Probar la generación de alertas, las consultas y los filtros disponibles; registrar respuestas HTTP. | **4** | Mateo | To Review |
+| **TS11** | **Atención de Alertas y Consulta REST de Auditoría** | **TSK181** | Review alert resolution and audit contracts | Revisar la resolución de alertas y las consultas REST de auditoría. | **4** | Mateo | To Review |
+| **TS11** | **Atención de Alertas y Consulta REST de Auditoría** | **TSK182** | Test resolution and audit authorization | Validar atención de alertas, filtros de auditoría y restricciones de autorización. | **4** | Mateo | To Review |
+| **TS12** | **Gestión REST de Recomendaciones y Ofertas Estratégicas** | **TSK183** | Review recommendations and offers REST contracts | Revisar los métodos REST de recomendaciones y ofertas, sus DTO y respuestas. | **5** | Dany | To Review |
+| **TS12** | **Gestión REST de Recomendaciones y Ofertas Estratégicas** | **TSK184** | Test recommendations and offer lifecycle | Probar generación, consulta, descarte de recomendaciones y gestión del estado de ofertas. | **5** | Dany | To Review |
+| **TS13** | **Consulta REST de Indicadores y Reportes Operativos** | **TSK185** | Define operational reporting REST endpoints | Definir los contratos REST para Dashboard y reportes de inventario, movimientos y mermas. | **6** | Gior | To Do |
+| **TS13** | **Consulta REST de Indicadores y Reportes Operativos** | **TSK186** | Implement and document operational reports API | Implementar los recursos de reportes y documentar sus consultas y respuestas mediante Swagger/OpenAPI. | **6** | Gior | To Do |
+| **TS14** | **Gestión REST de Negocios y Usuarios** | **TSK187** | Review IAM user administration API | Revisar las operaciones REST de registro, consulta y cambio de estado de usuarios. | **4** | Johan | To Review |
+| **TS14** | **Gestión REST de Negocios y Usuarios** | **TSK188** | Implement business management REST service | Desarrollar las operaciones REST necesarias para consultar y administrar negocios. | **6** | Johan | To Do |
+| **TS15** | **Autenticación y Gestión de Sesiones** | **TSK189** | Review login and JWT validation REST contracts | Revisar los endpoints de autenticación y la validación de tokens JWT. | **5** | Yorch | To Review |
+| **TS15** | **Autenticación y Gestión de Sesiones** | **TSK190** | Implement session revocation and related tests | Completar la revocación de tokens y verificar el comportamiento del cierre de sesión. | **5** | Yorch | To Do |
+| **TS16** | **Roles, Contraseñas y Protección de Acceso** | **TSK191** | Review RBAC and protected API behavior | Revisar las restricciones por roles, identidad del negocio y respuestas de acceso denegado. | **5** | Yorch | To Review |
+| **TS16** | **Roles, Contraseñas y Protección de Acceso** | **TSK192** | Implement password management REST contracts | Completar las operaciones de cambio y recuperación de contraseñas y sus validaciones. | **5** | Yorch | To Do |
+
+---
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+Durante el Sprint 4 se continuó con la revisión y consolidación del Backend de BodeGo, desarrollado con Java y Spring Boot. Las actividades se enfocaron en las funcionalidades restantes del sistema y en la revisión de los servicios REST, la autenticación y la seguridad de la plataforma.
+
+A continuación, se presentan los commits identificados en el historial de GitHub, incluyendo los cambios registrados durante el Sprint 4 y contribuciones anteriores de los integrantes del equipo que forman parte de la evolución del proyecto.
+
+---
+
+**Backend — Historial de desarrollo y consolidación de servicios REST**
+
+| Repository | Branch | Commit ID | Commit Message | Commit Message Body | Committed on |
+|---|---|---|---|---|---|
+| Bleim-154/bodego-platform-backend | master | `c657cfb` | back fix | Registro de correcciones y ajustes del Backend. El detalle de los componentes modificados debe verificarse en los cambios del commit. | 29/11/2026 |
+| Bleim-154/bodego-platform-backend | master | `91e7d29` | back fix | Correcciones previas realizadas sobre el Backend de BodeGo para continuar con la consolidación de sus servicios. | 12/11/2026 |
+| Bleim-154/bodego-platform-backend | master | `943f1b4` | context | Modificaciones relacionadas con la organización de los contextos del Backend. | 12/11/2026 |
+| Danysss-cmd/bodego-platform-backend | master | `08f850b` | feat(strategic-offers): expose offers and recommendations REST endpoints | Implementación de endpoints REST para la gestión de ofertas y recomendaciones estratégicas de BodeGo. | 10/11/2026 |
+| SirEthan04/bodego-platform-backend | master | `bfbb78c` | feature/monitoring | Desarrollo de funcionalidades relacionadas con el monitoreo del inventario y las alertas operativas. | 10/11/2026 |
+| Bleim-154/bodego-platform-backend | master | `9ad4570` | context | Cambios en la organización de los contextos y componentes del Backend de BodeGo. | 10/11/2026 |
+| yowuan/bodego-platform-backend | master | `e33db52` | separate invetory from catalog. | Separación del contexto de Inventario respecto al contexto de Catálogo, permitiendo diferenciar sus responsabilidades dentro de la arquitectura. | 10/11/2026 |
+
+**EVIDENCIA DEL HISTORIAL DE COMMITS**
+
+[Insertar captura del historial de commits del Backend]
+
+*Figura X. Historial de commits registrados en el repositorio del Backend de BodeGo.*
+
+**Repositorio:** https://github.com/Bleim-154/bodego-platform-backend/commits/master/
+
+---
+
+Las evidencias presentadas permiten identificar los cambios registrados durante la etapa final de desarrollo y las contribuciones previas de los integrantes que participaron en la construcción de BodeGo.
+
+Cabe señalar que el commit del Frontend se incluye únicamente como antecedente de participación del integrante correspondiente, mientras que las actividades de implementación del Sprint 4 se concentraron en el Backend.
+
+---
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+---
+
+Durante el Sprint 4 se continuó con la consolidación de los servicios REST del Backend de BodeGo, desarrollados mediante Java y Spring Boot. Las actividades se centraron en las funcionalidades de monitoreo del inventario, alertas, recomendaciones estratégicas, ofertas y gestión de acceso, así como en la revisión de los servicios correspondientes a la etapa final del proyecto.
+
+A continuación, se presentan las evidencias visuales de las principales funcionalidades disponibles en el Backend, utilizando Swagger UI para mostrar sus operaciones REST.
+
+**Evidencias del Backend**
+
+**Gestión y consulta de alertas**
+
+![Gestión de alertas del Backend](Recursos/images/sprint4_alertas.jpg)
+
+*Figura X. Documentación y consulta de alertas de inventario mediante los endpoints REST de BodeGo.*
+
+---
+
+**Consulta de recomendaciones estratégicas**
+
+![Recomendaciones estratégicas del Backend](Recursos/images/sprint4_recomendaciones.jpg)
+
+*Figura X. Documentación del servicio REST para consultar recomendaciones estratégicas relacionadas con el inventario.*
+
+---
+
+**Gestión de ofertas estratégicas**
+
+![Ofertas estratégicas del Backend](Recursos/images/sprint4_ofertas.jpg)
+
+*Figura X. Documentación de los endpoints REST para registrar y administrar ofertas estratégicas de BodeGo.*
+
+---
+
+**Autenticación de usuarios**
+
+![Autenticación del Backend](Recursos/images/sprint4_autenticacion.jpg)
+
+*Figura X. Documentación del endpoint REST de autenticación para el inicio de sesión de usuarios.*
+
+---
+
+**Video demostrativo del Backend**
+
+Para complementar las capturas presentadas, se incluye un video demostrativo que permite visualizar la ejecución de las principales operaciones REST disponibles en el Backend de BodeGo.
+
+**Enlace al video:** [Agregar enlace del video demostrativo]
+
+---
+
+Las evidencias presentadas permiten identificar los servicios REST disponibles en la versión final del Backend y los avances realizados en su consolidación durante el Sprint 4.
+
+---
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 4 se continuó con la implementación y documentación de los servicios REST del Backend de BodeGo, desarrollado con **Java y Spring Boot**. Los servicios documentados comprenden alertas, auditoría, recomendaciones y ofertas estratégicas, gestión de usuarios y autenticación. Su documentación interactiva se presenta mediante **OpenAPI y Swagger UI**.
+
+A continuación, se enumeran los endpoints correspondientes al Sprint 4, indicando individualmente los métodos HTTP y las operaciones disponibles. Posteriormente, se describen sus parámetros y se presentan ejemplos de solicitudes y respuestas elaborados a partir de los contratos del Backend.
+
+---
+
+**Servicios REST correspondientes al Sprint 4**
+
+| **Technical Story** | **Módulo** | **Método HTTP** | **Endpoint** | **Descripción** |
+|---|---|---|---|---|
+| TS10 | Alertas | POST | `/api/v1/alerts/generate` | Generar alertas a partir de las condiciones del inventario. |
+| TS10 | Alertas | GET | `/api/v1/alerts` | Consultar alertas. |
+| TS10 | Alertas | GET | `/api/v1/alerts/{id}` | Consultar una alerta por su identificador `id`. |
+| TS11 | Atención de alertas | PATCH | `/api/v1/alerts/{id}/resolve` | Registrar la atención de una alerta mediante su `id`, sin cuerpo de solicitud. |
+| TS11 | Auditoría | GET | `/api/v1/audit-logs` | Consultar registros de auditoría. |
+| TS11 | Auditoría | GET | `/api/v1/audit-logs/{id}` | Consultar un registro de auditoría por `id`. |
+| TS12 | Recomendaciones | POST | `/api/v1/recommendations/generate` | Generar recomendaciones estratégicas. |
+| TS12 | Recomendaciones | GET | `/api/v1/recommendations` | Consultar recomendaciones mediante filtros opcionales `businessId`, `productId`, `type` y `dismissed`. |
+| TS12 | Recomendaciones | GET | `/api/v1/recommendations/{id}` | Consultar una recomendación mediante `id`. |
+| TS12 | Recomendaciones | PATCH | `/api/v1/recommendations/{id}/dismiss` | Descartar una recomendación mediante `id`, sin cuerpo JSON. |
+| TS12 | Ofertas estratégicas | POST | `/api/v1/offers` | Registrar una oferta. |
+| TS12 | Ofertas estratégicas | GET | `/api/v1/offers` | Consultar ofertas mediante filtros opcionales `businessId`, `productId` y `active`. |
+| TS12 | Ofertas estratégicas | GET | `/api/v1/offers/{id}` | Consultar una oferta por `id`. |
+| TS12 | Ofertas estratégicas | PUT | `/api/v1/offers/{id}` | Actualizar título, descuento y período de vigencia de una oferta. |
+| TS12 | Ofertas estratégicas | PATCH | `/api/v1/offers/{id}/activate` | Activar una oferta existente mediante `id`. |
+| TS12 | Ofertas estratégicas | PATCH | `/api/v1/offers/{id}/deactivate` | Desactivar una oferta existente mediante `id`. |
+| TS14 | Gestión de usuarios | POST | `/api/v1/iam/users` | Registrar un empleado del negocio autenticado. |
+| TS14 | Gestión de usuarios | GET | `/api/v1/iam/users` | Consultar usuarios del negocio con paginación opcional `page` y `size` (valores predeterminados 0 y 20). |
+| TS14 | Gestión de usuarios | GET | `/api/v1/iam/users/{userId}` | Consultar un usuario administrado por su identificador `userId`. |
+| TS14 | Gestión de usuarios | PATCH | `/api/v1/iam/users/{userId}/status` | Activar o desactivar un empleado. |
+| TS15 | Autenticación | POST | `/api/v1/auth/login` | Iniciar sesión con `email` y `password` en el cuerpo JSON. |
+| TS15 | Autenticación | GET | `/api/v1/auth/me` | Consultar la identidad autenticada mediante el encabezado `Authorization: Bearer <token>`. |
+
+La tabla contiene **22 operaciones REST declaradas** en la versión final del Backend. Se presenta cada combinación de método HTTP y ruta en una fila independiente. Las funcionalidades previstas para **TS13 (indicadores y reportes)** y parte de **TS16 (contraseñas)** no tienen controladores REST específicos en la versión revisada; la protección por roles sí existe como configuración de seguridad, pero no constituye un endpoint independiente.
+
+---
+
+**Parámetros y respuestas de los servicios REST**
+
+Las operaciones GET permiten consultar información mediante identificadores y filtros opcionales. Las operaciones POST reciben solicitudes JSON y las operaciones PATCH o PUT realizan cambios de estado o actualizaciones. Las rutas protegidas utilizan autenticación JWT y los permisos correspondientes.
+
+| **Módulo** | **Parámetros principales** | **Respuesta esperada** |
+|---|---|---|
+| Alertas | `businessId`, `productId`, `lotId`, `resolved`, `id` | `200 OK` con lista de alertas o alerta individual; `POST /generate` devuelve las nuevas alertas. |
+| Auditoría | `businessId`, `entityType`, `entityId`, `id` | `200 OK` con los registros consultados. |
+| Recomendaciones estratégicas | `businessId`, `productId`, `type`, `dismissed`, `id` | `200 OK` con recomendaciones o el registro modificado. |
+| Ofertas estratégicas | `businessId`, `productId`, `title`, `discountPercentage`, `startDate`, `endDate`, `active`, `id` | `201 Created` al registrar o `200 OK` al consultar, editar o cambiar estado. |
+| Gestión de usuarios | `fullName`, `email`, `password`, `page`, `size`, `userId`, `active` | `201 Created` al registrar un empleado o `200 OK` al consultar y modificar su estado. |
+| Autenticación | `email`, `password`, encabezado `Authorization` | `200 OK` con el token de acceso o los datos de la identidad autenticada. |
+
+Los filtros disponibles dependen del endpoint. Por ejemplo, las consultas de alertas permiten combinar filtros y las consultas de usuarios admiten paginación. La cuenta autenticada condiciona el alcance de negocio y los permisos aplicados por Spring Security.
+
+---
+
+**Ejemplos de solicitudes y respuestas de los servicios REST**
+
+Los siguientes ejemplos utilizan **datos ficticios** y representan las estructuras de solicitud y respuesta definidas en el Backend. No sustituyen las respuestas reales que deben obtenerse en Swagger UI.
+
+**Ejemplo 1. TS10 — Generación de alertas**
+
+**Solicitud:** `POST /api/v1/alerts/generate`
+
+```json
+{
+  "businessId": 1
+}
+```
+
+**Respuesta ilustrativa — `200 OK`:**
+
+```json
+[]
+```
+
+El servicio evalúa las condiciones de stock y vencimiento del negocio. Cuando no se generan alertas nuevas, devuelve una colección vacía.
+
+---
+
+**Ejemplo 2. TS11 — Consulta de registros de auditoría**
+
+**Solicitud:** `GET /api/v1/audit-logs?businessId=1&entityType=PRODUCT`
+
+**Respuesta ilustrativa — `200 OK`:**
+
+```json
+[
+  {
+    "id": 5,
+    "businessId": 1,
+    "userId": 3,
+    "action": "UPDATE",
+    "entityType": "PRODUCT",
+    "entityId": 10,
+    "description": "Actualización de un producto",
+    "occurredAt": "2026-11-29T15:00:00Z",
+    "createdAt": "2026-11-29T15:00:00Z",
+    "updatedAt": "2026-11-29T15:00:00Z"
+  }
+]
+```
+
+La respuesta permite identificar el tipo de acción, la entidad afectada y el usuario relacionado con el registro de auditoría.
+
+---
+
+**Ejemplo 3. TS12 — Consulta de recomendaciones estratégicas**
+
+**Solicitud:** `GET /api/v1/recommendations?businessId=1&type=RESTOCK`
+
+**Respuesta ilustrativa — `200 OK`:**
+
+```json
+[
+  {
+    "id": 8,
+    "businessId": 1,
+    "productId": 10,
+    "lotId": null,
+    "type": "RESTOCK",
+    "message": "Evaluar reposición del producto",
+    "generatedAt": "2026-11-29T16:00:00Z",
+    "dismissed": false,
+    "createdAt": "2026-11-29T16:00:00Z",
+    "updatedAt": "2026-11-29T16:00:00Z"
+  }
+]
+```
+
+El endpoint permite consultar recomendaciones asociadas al inventario y aplicar filtros por negocio y tipo.
+
+---
+
+**Ejemplo 4. TS12 — Registro de ofertas estratégicas**
+
+**Solicitud:** `POST /api/v1/offers`
+
+```json
+{
+  "businessId": 1,
+  "productId": 10,
+  "title": "Descuento por rotación",
+  "discountPercentage": 10,
+  "startDate": "2026-12-01",
+  "endDate": "2026-12-10"
+}
+```
+
+**Respuesta ilustrativa — `201 Created`:**
+
+```json
+{
+  "id": 12,
+  "businessId": 1,
+  "productId": 10,
+  "title": "Descuento por rotación",
+  "discountPercentage": 10,
+  "startDate": "2026-12-01",
+  "endDate": "2026-12-10",
+  "active": true,
+  "createdAt": "2026-11-29T17:00:00Z",
+  "updatedAt": "2026-11-29T17:00:00Z"
+}
+```
+
+El servicio registra una oferta para un producto del negocio, verificando los datos comerciales y la vigencia del descuento.
+
+---
+
+**Ejemplo 5. TS14 — Consulta paginada de usuarios**
+
+**Solicitud:** `GET /api/v1/iam/users?page=0&size=20`
+
+**Respuesta ilustrativa — `200 OK`:**
+
+```json
+{
+  "items": [],
+  "page": 0,
+  "size": 20,
+  "hasNext": false
+}
+```
+
+El servicio permite consultar usuarios del negocio autenticado mediante paginación. La respuesta puede estar vacía cuando no existen registros en la página solicitada.
+
+---
+
+**Ejemplo 6. TS15 — Inicio de sesión con credenciales**
+
+**Solicitud:** `POST /api/v1/auth/login`
+
+```json
+{
+  "email": "empleado@example.com",
+  "password": "[CONTRASEÑA_DE_PRUEBA]"
+}
+```
+
+**Respuesta ilustrativa — `200 OK`:**
+
+```json
+{
+  "accessToken": "[TOKEN_OCULTO]",
+  "tokenType": "Bearer",
+  "expiresIn": 3600
+}
+```
+
+El servicio valida las credenciales y, cuando son correctas, devuelve un token JWT. El tiempo de expiración es configurado por el Backend; el valor mostrado es únicamente ilustrativo.
+
+---
+
+**Ejemplo 7. TS15 — Consulta de la identidad autenticada**
+
+**Solicitud:** `GET /api/v1/auth/me`
+
+Encabezado requerido: `Authorization: Bearer [TOKEN_DE_PRUEBA]`
+
+**Respuesta ilustrativa — `200 OK`:**
+
+```json
+{
+  "userId": 3,
+  "businessId": 1,
+  "role": "EMPLOYEE"
+}
+```
+
+La operación permite identificar al usuario y al negocio asociados a la sesión autenticada, sin devolver la contraseña.
+
+---
+
+**Códigos HTTP utilizados por los servicios REST**
+
+| **Código HTTP** | **Descripción** |
+|---|---|
+| `200 OK` | Consulta, actualización o generación procesada correctamente. |
+| `201 Created` | Registro exitoso de un recurso nuevo, como una oferta o un empleado. |
+| `400 Bad Request` | La solicitud contiene datos inválidos o no cumple una regla de validación. |
+| `401 Unauthorized` | Falta autenticación o el token presentado no es válido. |
+| `403 Forbidden` | El usuario autenticado no cuenta con autorización para la operación. |
+| `404 Not Found` | El recurso solicitado no fue encontrado. |
+
+Los códigos exactos de error y los casos de negocio deben confirmarse mediante solicitudes ejecutadas en Swagger UI y respuestas reales del servidor.
+
+---
+
+**Evidencias de documentación de servicios REST mediante Swagger UI**
+
+La documentación interactiva permite revisar los métodos HTTP, las rutas, los parámetros, los esquemas de solicitud y las respuestas de los servicios correspondientes al Sprint 4.
+
+![Documentación de alertas](Recursos/images/sprint4_endpoints_alertas.jpg)
+
+*Documentación de los servicios de alertas y atención de alertas (TS10–TS11).*
+
+![Documentación de auditoría](Recursos/images/sprint4_endpoints_auditoria.jpg)
+
+*Documentación de los endpoints de consulta de auditoría (TS11).*
+
+![Documentación de recomendaciones y ofertas](Recursos/images/sprint4_endpoints_estrategicos.jpg)
+
+*Documentación de los servicios de recomendaciones y ofertas estratégicas (TS12).*
+
+![Documentación de usuarios](Recursos/images/sprint4_endpoints_usuarios.jpg)
+
+*Documentación de los servicios de gestión de usuarios (TS14).*
+
+![Documentación de autenticación](Recursos/images/sprint4_endpoints_autenticacion.jpg)
+
+*Documentación de los servicios de autenticación mediante JWT (TS15).*
+
+---
+
+**Documentación y repositorio del Backend**
+
+**Swagger UI local:** `http://localhost:8091/swagger-ui/index.html`
+
+**OpenAPI JSON local:** `http://localhost:8091/v3/api-docs`
+
+**Repositorio:** https://github.com/Bleim-154/bodego-platform-backend
+
+**Documentación desplegada:** [Agregar la URL pública de Swagger UI, una vez verificada]
+
+La documentación reúne las operaciones REST disponibles en la versión revisada del Backend. Se mantienen como pendientes los servicios de reportes e indicadores (TS13) y las operaciones de cambio y recuperación de contraseñas previstas en TS16, que no cuentan con endpoints independientes en el código analizado.
+
+Las evidencias presentadas permiten identificar los servicios disponibles y facilitan la comprensión de sus contratos, complementando la validación y evaluación de BodeGo durante el Sprint 4.
+
+---
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Durante el Sprint 4 se continuó con la revisión y consolidación de la infraestructura utilizada para el Backend de BodeGo, desarrollado con Java y Spring Boot. Para esta etapa se tomó como referencia la configuración realizada durante el Sprint 3 mediante Render y PostgreSQL, con el propósito de verificar las condiciones necesarias para el funcionamiento de los servicios REST de la plataforma.
+
+Debido a que el Sprint 4 se concentró en el Backend, las evidencias de configuración y despliegue anteriores se reutilizan como referencia de la infraestructura existente. Asimismo, se contempla la verificación de los servicios correspondientes a esta etapa mediante Swagger UI.
+
+A continuación, se presentan los pasos y las evidencias relacionadas con el despliegue del Backend de BodeGo.
+
+**Paso 1. Verificación de la base de datos PostgreSQL**
+
+Se tomó como referencia la base de datos PostgreSQL configurada en Render durante el Sprint 3. Esta base de datos permite almacenar la información utilizada por los diferentes módulos del Backend, incluyendo los registros de inventario, monitoreo y gestión de usuarios.
+
+![Configuración de PostgreSQL en Render](Recursos/images/deployOP1.jpg)
+
+*Configuración de la base de datos PostgreSQL en Render.*
+
+**Paso 2. Revisión de la configuración del servicio Backend en Render**
+
+Se tomó como referencia el servicio web `bodego-platform-backend`, configurado previamente en Render. Esta configuración permite alojar la API REST de BodeGo y proporciona el entorno necesario para ejecutar la aplicación desarrollada con Spring Boot.
+
+![Configuración del Backend en Render](Recursos/images/deployOP2.jpg)
+
+*Configuración general del servicio Backend de BodeGo en Render.*
+
+**Paso 3. Verificación del repositorio y la configuración de Docker**
+
+El Backend de BodeGo se encuentra alojado en el repositorio `Bleim-154/bodego-platform-backend`, utilizando la rama `master`.
+
+La configuración de Docker permite construir y ejecutar la aplicación en Render mediante el archivo `Dockerfile`, manteniendo el proceso de despliegue utilizado durante el Sprint anterior.
+
+![Configuración del repositorio y Docker](Recursos/images/deployOP3.jpg)
+
+*Vinculación del repositorio de GitHub y configuración de Docker para el Backend.*
+
+**Paso 4. Revisión de las variables de entorno**
+
+Se revisó la configuración de las variables de entorno necesarias para ejecutar el Backend, incluyendo los parámetros de conexión con PostgreSQL, la configuración de CORS y los valores relacionados con la autenticación JWT.
+
+Estas variables permiten administrar la configuración del sistema sin incorporar credenciales y otros datos sensibles directamente en el código fuente.
+
+![Variables de entorno del Backend](Recursos/images/deployOP4.jpg)
+
+*Variables de entorno configuradas para el Backend de BodeGo en Render.*
+
+**Paso 5. Revisión del proceso de despliegue del Backend**
+
+Se tomó como referencia el proceso de despliegue documentado durante el Sprint 3. La captura permite observar los registros generados durante la ejecución del Backend en Render y el inicio de los componentes de Spring Boot.
+
+Esta evidencia corresponde al despliegue anterior y permite documentar el procedimiento empleado para publicar el servicio.
+
+![Registros de despliegue del Backend](Recursos/images/deployOP5.jpg)
+
+*Registros de ejecución durante el despliegue del Backend en Render.*
+
+Para acreditar una actualización realizada durante el Sprint 4, se deberá incorporar una captura adicional del historial o de los registros del nuevo despliegue, si corresponde.
+
+[Insertar nueva captura: `Recursos/images/sprint4_deployOP5.jpg`]
+
+**Paso 6. Verificación del estado del Backend**
+
+Como antecedente, se presenta la evidencia del estado **Deploy succeeded / Live** obtenido durante el despliegue del Sprint 3.
+
+Esta captura demuestra que el Backend fue publicado correctamente en aquella etapa. Para comprobar la disponibilidad de la versión final, se contempla revisar nuevamente su estado en Render y verificar las respuestas de los servicios de salud del Backend.
+
+![Estado del Backend desplegado](Recursos/images/deployOP6.jpg)
+
+*Confirmación del despliegue exitoso del Backend de BodeGo en Render.*
+
+Para evidenciar la disponibilidad actual del Backend, se debe agregar una captura de Render o de una solicitud de verificación ejecutada contra la versión final.
+
+[Insertar nueva captura: `Recursos/images/sprint4_deployOP6.jpg`]
+
+**Paso 7. Verificación de los servicios REST mediante Swagger UI**
+
+Finalmente, se contempla la verificación de los servicios REST correspondientes al Sprint 4 mediante Swagger UI.
+
+Esta herramienta permite visualizar y ejecutar las operaciones disponibles en los módulos de alertas, auditoría, recomendaciones, ofertas estratégicas, gestión de usuarios y autenticación.
+
+Para complementar las evidencias del despliegue, se debe mostrar una solicitud ejecutada y su respuesta HTTP, permitiendo comprobar la comunicación con el Backend.
+
+[Insertar nueva captura: `Recursos/images/sprint4_deployOP7.jpg`]
+
+*Verificación de los servicios REST del Sprint 4 mediante Swagger UI.*
+
+---
+
+**Resultado de la revisión del despliegue**
+
+Las evidencias presentadas permiten identificar la infraestructura previamente configurada para el Backend de BodeGo, incluyendo PostgreSQL, Render, Docker y las variables de entorno necesarias para su funcionamiento.
+
+Las capturas reutilizadas corresponden al Sprint 3 y documentan la configuración y el despliegue anterior. Para verificar la versión final del Sprint 4, estas evidencias deberán complementarse con capturas actualizadas del estado del servicio y de la ejecución de los endpoints REST.
+
+**Repositorio del Backend:** https://github.com/Bleim-154/bodego-platform-backend
+
+**URL pública del Backend:** [Agregar URL verificada del Backend en Render]
+
+**Documentación Swagger UI:** `[URL pública del Backend]/swagger-ui/index.html`
+
+De esta manera, las evidencias de despliegue complementan las actividades de desarrollo, ejecución y documentación de los servicios REST realizadas durante la etapa final de BodeGo.
+
+---
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Durante el Sprint 4, los integrantes del equipo de BodeGo continuaron colaborando en la revisión y consolidación de los servicios REST del Backend, desarrollado con Java y Spring Boot. Las actividades se organizaron de acuerdo con las responsabilidades establecidas en el Sprint Planning y se gestionaron mediante el repositorio de GitHub del proyecto.
+
+Para evidenciar el trabajo colaborativo, se presentan las vistas de Insights, Contributors y Commits del repositorio Backend. Estas evidencias permiten identificar la participación de los integrantes y dar seguimiento a los cambios realizados en la plataforma.
+
+**Colaboración en el Backend**
+
+Durante el Sprint 4, el trabajo se centró en las funcionalidades de monitoreo, alertas, auditoría, recomendaciones y ofertas estratégicas, gestión de usuarios, autenticación y seguridad. Las actividades contribuyeron a la consolidación de la API REST de BodeGo y a la revisión de su funcionamiento.
+
+Insights
+
+![Estructura / Back Insight](Recursos/images/insightsBack.jpg)
+
+Contributors
+
+![Estructura / Back Contributors](Recursos/images/contributorsBack.jpg)
+
+Commits
+
+![Estructura / Back Commits](Recursos/images/commitsBack.jpg)
+
+**Repositorio del Backend:** https://github.com/Bleim-154/bodego-platform-backend
+
+---
+
 ## 5.3. Validation Interviews
 
 ### 5.3.1. Diseño de Entrevistas
