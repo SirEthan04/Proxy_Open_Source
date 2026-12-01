@@ -3425,9 +3425,9 @@ El sprint comprende **16 User Stories (US35–US50)** y **7 Technical Stories (T
 
 **EVIDENCIA DEL SPRINT BACKLOG 4**
 
-[Insertar captura del tablero de Trello correspondiente al Sprint 4]
+![Insertar captura del tablero de Trello correspondiente al Sprint 4](Recursos/images/sprint4trello.jpg)
 
-**Enlace:** [Agregar URL pública del tablero de Trello]
+**Enlace:** [https://trello.com/invite/b/6aac64ebaf51e9bfb4c107de/ATTI7980c4d39c19509f8439a763ed2f3081F674FEDD/bodego](https://trello.com/invite/b/6aac64ebaf51e9bfb4c107de/ATTI7980c4d39c19509f8439a763ed2f3081F674FEDD/bodego)
 
 ---
 
@@ -3524,7 +3524,7 @@ A continuación, se presentan las evidencias visuales de las principales funcion
 
 **Gestión y consulta de alertas**
 
-![Gestión de alertas del Backend](Recursos/images/sprint4_alertas.jpg)
+![Gestión de alertas del Backend](Recursos/images/sprint4alertas.jpg)
 
 *Figura X. Documentación y consulta de alertas de inventario mediante los endpoints REST de BodeGo.*
 
@@ -3532,7 +3532,7 @@ A continuación, se presentan las evidencias visuales de las principales funcion
 
 **Consulta de recomendaciones estratégicas**
 
-![Recomendaciones estratégicas del Backend](Recursos/images/sprint4_recomendaciones.jpg)
+![Recomendaciones estratégicas del Backend](Recursos/images/sprint4recomendaciones.jpg)
 
 *Figura X. Documentación del servicio REST para consultar recomendaciones estratégicas relacionadas con el inventario.*
 
@@ -3540,7 +3540,7 @@ A continuación, se presentan las evidencias visuales de las principales funcion
 
 **Gestión de ofertas estratégicas**
 
-![Ofertas estratégicas del Backend](Recursos/images/sprint4_ofertas.jpg)
+![Ofertas estratégicas del Backend](Recursos/images/sprint4ofertas.jpg)
 
 *Figura X. Documentación de los endpoints REST para registrar y administrar ofertas estratégicas de BodeGo.*
 
@@ -3548,7 +3548,7 @@ A continuación, se presentan las evidencias visuales de las principales funcion
 
 **Autenticación de usuarios**
 
-![Autenticación del Backend](Recursos/images/sprint4_autenticacion.jpg)
+![Autenticación del Backend](Recursos/images/sprint4autenticacion.jpg)
 
 *Figura X. Documentación del endpoint REST de autenticación para el inicio de sesión de usuarios.*
 
@@ -3558,7 +3558,7 @@ A continuación, se presentan las evidencias visuales de las principales funcion
 
 Para complementar las capturas presentadas, se incluye un video demostrativo que permite visualizar la ejecución de las principales operaciones REST disponibles en el Backend de BodeGo.
 
-**Enlace al video:** [Agregar enlace del video demostrativo]
+**Enlace al video:** https://youtu.be/gwrDIVL9nkg
 
 ---
 
