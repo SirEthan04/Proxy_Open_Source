@@ -4208,6 +4208,18 @@ Durante el Sprint 2 se avanzó en el desarrollo del Frontend Web de BodeGo utili
 
 Durante el Sprint 3 se avanzó en la implementación de los servicios REST del Backend utilizando Java y Spring Boot, desarrollando funcionalidades relacionadas con productos, categorías, lotes, movimientos de inventario, mermas, conteos físicos y solicitudes de corrección. Asimismo, se incorporaron mejoras en la Landing Page y el Frontend Web, complementadas con la documentación de endpoints mediante Swagger UI. Los avances permitieron fortalecer la arquitectura de la solución y continuar con la integración de sus componentes, además de mejorar la coordinación del equipo y la trazabilidad de las actividades realizadas.
 
+**Sprint 4:**
+
+Durante el Sprint 4 se continuó con la consolidación del Backend de BodeGo, utilizando Java y Spring Boot para fortalecer los servicios REST relacionados con alertas de inventario, auditoría, recomendaciones y ofertas estratégicas, gestión de usuarios y autenticación mediante JWT. Asimismo, se reforzó la documentación técnica de la API utilizando Swagger UI y se revisaron las configuraciones de seguridad, integración y despliegue mediante Render y PostgreSQL. Esta etapa permitió consolidar los componentes principales de la plataforma, organizar las evidencias de funcionamiento y fortalecer las capacidades del equipo en el desarrollo de servicios Backend, la comunicación técnica y el trabajo colaborativo.
+
+**Conclusión general**
+
+A lo largo de los cuatro sprints, el equipo desarrolló BodeGo como una solución tecnológica orientada a mejorar la gestión de inventarios de bodegas y minimarkets. El proyecto evolucionó desde la presentación de su propuesta de valor mediante una Landing Page hasta la construcción de una aplicación web con Angular y una API REST desarrollada con Java y Spring Boot.
+
+La aplicación de metodologías ágiles, el uso de GitHub para el control de versiones y la documentación de servicios mediante Swagger UI contribuyeron a organizar el desarrollo y mantener la trazabilidad de los avances. Asimismo, el trabajo colaborativo permitió fortalecer las competencias del equipo en análisis de requisitos, diseño de interfaces, arquitectura de software, implementación de servicios REST y documentación técnica.
+
+En conjunto, BodeGo representa la aplicación práctica de los conocimientos adquiridos durante el curso de Desarrollo de Aplicaciones Open Source, integrando herramientas y tecnologías modernas para construir una plataforma orientada a facilitar el control de productos, lotes y operaciones de inventario en pequeños negocios.
+
 ---
 
 # Video About-the-Team
